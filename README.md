@@ -1,4 +1,4 @@
-#👋 Hola, soy Ari
+👋 Hola, soy Ari
 
 Estratega de marca y diseñadora. Pienso en sistemas, trabajo con narrativas y de vez en cuando rompo cosas para ver cómo funcionan por dentro.
 
