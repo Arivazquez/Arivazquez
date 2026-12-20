@@ -1,8 +1,6 @@
 # Hola, soy Ari
 
-**Estratega de cultural foresight.** Estudio las señales débiles de la cultura y el consumo y las convierto en escenarios y decisiones para marcas de lujo, belleza y moda.
-
-Empecé en la moda y seguí por la comunicación transmedia. Hoy trabajo con la estrategia, la cultura y la experiencia, y me interesa la cultura como sistema y como relato.
+**Estratega de cultural foresight.** Estudio las señales débiles de la cultura y el consumo y las convierto en escenarios y decisiones para marcas.
 
 ---
 
