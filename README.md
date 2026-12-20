@@ -1,8 +1,8 @@
 # Hola, soy Ari 👋
 
-**Estratega de cultural foresight.** Leo señales débiles en la cultura y el consumo y las traduzco en escenarios y decisiones para marcas de lujo, belleza y moda.
+**Estratega de cultural foresight.** Estudio las señales débiles de la cultura y el consumo y las convierto en escenarios y decisiones para marcas de lujo, belleza y moda.
 
-Vengo de la moda, pasé por la comunicación transmedia y ahora trabajo en el cruce entre estrategia, cultura y experiencia. Esa mezcla es mi método: mirar la cultura como un sistema y contarla como una historia.
+Vengo de la moda y de la comunicación transmedia, y hoy trabajo entre la estrategia, la cultura y la experiencia. Miro la cultura como un sistema y la cuento como una historia.
 
 ---
 
@@ -26,6 +26,4 @@ Vengo de la moda, pasé por la comunicación transmedia y ahora trabajo en el cr
 
 ### ✉️ Dónde encontrarme
 
-[Substack](https://arivazquez.substack.com) · [LinkedIn](PEGA-AQUI-TU-URL-DE-LINKEDIN) · [Instagram](https://www.instagram.com/ari.uploading/)
-
-
+[Substack](https://arivazquez.substack.com) · [LinkedIn](https://www.linkedin.com/in/ariadna-vazquez-sevilla-0117b0199/) · [Instagram](https://www.instagram.com/ari.uploading/)
